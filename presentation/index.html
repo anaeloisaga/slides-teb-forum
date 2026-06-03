@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Residential VPP: Turning Home Energy into a Traded Asset — TEB Forum Vienna 2026</title>
+    <script>
+      const deck = new URLSearchParams(window.location.search).get('deck');
+      if (deck === 'energy-bridge') {
+        document.title = 'Residential VPP: Turning Home Energy into a Traded Asset — TEB Forum Vienna 2026';
+      } else if (deck === 'flexa') {
+        document.title = 'Flexa — Virtual Power Plant';
+      } else {
+        document.title = 'What is a Virtual Power Plant? — KubeCon 2026';
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
