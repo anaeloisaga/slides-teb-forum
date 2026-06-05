@@ -18,10 +18,13 @@ import './index.css';
 import PresentationTEB from './PresentationTEB';
 import PresentationFlexa from './PresentationFlexa';
 import PresentationEnergyBridge from './PresentationEnergyBridge';
+import PresentationEV from './PresentationEV';
 
 const deck = new URLSearchParams(window.location.search).get('deck');
 createRoot(document.getElementById('root')).render(
-  deck === 'flexa' ? <PresentationFlexa />
+  deck === 'ev' ? <PresentationEV />
+  : deck === 'flexa' ? <PresentationFlexa />
   : deck === 'energy-bridge' ? <PresentationEnergyBridge />
-  : <PresentationTEB />
+  : deck === 'teb' ? <PresentationTEB />
+  : <PresentationEV />
 );

@@ -646,6 +646,17 @@ export default function PresentationEnergyBridge() {
               <div style={{ width: 1, height: 14, background: c.surfaceLight }} />
               <T.Cap>TEB Forum Vienna 2026</T.Cap>
             </div>
+
+            <div style={{ marginTop: 8, textAlign: 'center' }}>
+              <T.Cap color={c.textDim} style={{ fontSize: 9, opacity: 0.6 }}>
+                Some slide components adapted from{' '}
+                <a href="https://whatisavpp.com/slides/?slideIndex=1&stepIndex=0"
+                  style={{ color: c.textDim, textDecoration: 'underline', opacity: 0.8 }}
+                  target="_blank" rel="noopener noreferrer">
+                  whatisavpp.com
+                </a>
+              </T.Cap>
+            </div>
           </Col>
         </div>
         <Notes>One clean ending. The closing line echoes the opening provocation — it's the same argument, now proven. Don't add anything. Let it land. Stay on screen for questions.</Notes>
